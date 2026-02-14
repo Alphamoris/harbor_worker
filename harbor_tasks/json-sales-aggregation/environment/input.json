@@ -1,0 +1,14 @@
+[
+  {"product": "Laptop", "category": "Electronics", "quantity": 3, "price": 999.99},
+  {"product": "Headphones", "category": "Electronics", "quantity": 10, "price": 49.95},
+  {"product": "Apple", "category": "Groceries", "quantity": 50, "price": 1.20},
+  {"product": "Bread", "category": "Groceries", "quantity": 20, "price": 3.50},
+  {"product": "Milk", "category": "Groceries", "quantity": 15, "price": 4.99},
+  {"product": "T-Shirt", "category": "Clothing", "quantity": 8, "price": 19.99},
+  {"product": "Jeans", "category": "Clothing", "quantity": 5, "price": 45.00},
+  {"product": "Novel", "category": "Books", "quantity": 12, "price": 14.99},
+  {"product": "Textbook", "category": "Books", "quantity": 4, "price": 89.50},
+  {"product": "Notebook", "category": "Stationery", "quantity": 30, "price": 2.50},
+  {"product": "Pen", "category": "Stationery", "quantity": 100, "price": 0.99},
+  {"product": "Monitor", "category": "Electronics", "quantity": 2, "price": 349.00}
+]
